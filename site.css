@@ -337,6 +337,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .foot-brand p{margin:14px 0;max-width:36ch;font-size:.95rem}
 .socials{display:flex;gap:14px;font-weight:700}
 .foot-base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:48px;padding-block:20px;font-size:.85rem}
+.site-foot .credit{color:var(--mango);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.site-foot .credit:hover{color:var(--gold-hi)}
 .mobile-order{display:none}
 .nf{padding-block:120px}
 .nf .hero-btns{justify-content:center}
